@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo Selectors</title>
+  <style>
+   
+    .hover-demo:hover {
+      background-color: skyblue;
+      cursor: pointer;
+    }
+
+    a:link {
+      color: rgb(128, 75, 0);
+      text-decoration: none;
+    }
+    a:visited {
+  color: rgb(255, 0, 34);
+    }
+
+    a:active {
+      color: darkred;
+    }
+
+    ul li:first-child {
+      font-weight: bold;
+      color: teal;
+    }
+
+    .first-line::first-line {
+      font-variant: small-caps;
+      color: crimson;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pseudo-Selectors in CSS</h1>
+
+  <section>
+    <h2>1. Hover</h2>
+    <p class="hover-demo">When you move the mouse over this text, the background color will switch.</p>
+    <p>This selector works when the user places the mouse on top of an element. It’s usually used for buttons, links, and anything clickable.</p>
+  </section>
+
+  <section>
+    <h2>2. link</h2>
+    <a href="https://www.youtube.com">Visit YouTube</a>
+    <p>link affects a hyperlink before it has been visited. It controls the default look of a link (lets say the color of the link is red before being clicked it turns  brown after being visited).</p>
+  </section>
+
+  <section>
+    <h2>3. Active</h2>
+    <a href="https://www.youtube.com">Click Me Quickly</a>
+    <p>active,applies the style when the link is being pressed down. It gives quick feedback(colour change ) as the action happens.</p>
+  </section>
+
+  <section>
+    <h2>4. First-child</h2>
+    <ul>
+      <li>My first item</li>
+      <li>My second item</li>
+      <li>My third item</li>
+    </ul>
+    <p>first-child targets the very first child of a parent element. Here, the first list item looks different from the others.</p>
+  </section>
+
+  <section>
+    <h2>5. First-line</h2>
+    <p class="first-line">
+      The  first line of this paragraph shows in small caps and a different color. The others stay normal to make the difference known.
+    </p>
+    <p>  first-line is only for the very first line of a block element. It helpfuls in  making the start of a paragraph stand out.</p>
+  </section>
+</body>
+</html>
